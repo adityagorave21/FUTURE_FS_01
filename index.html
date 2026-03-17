@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Aditya Sachin Gorave – Full Stack Web Developer Portfolio"/>
+  <meta name="keywords" content="full stack developer, web development, portfolio, React, Node.js"/>
+  <meta name="author" content="Aditya Sachin Gorave"/>
+  <title>Aditya Gorave | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="logo">AG<span class="dot">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <ul class="mobile-menu" id="mobileMenu">
+      <li><a href="#about" onclick="closeMobile()">About</a></li>
+      <li><a href="#skills" onclick="closeMobile()">Skills</a></li>
+      <li><a href="#projects" onclick="closeMobile()">Projects</a></li>
+      <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-text">DEVELOPER</div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">Aditya<br/><span>Gorave</span></h1>
+      <p class="hero-role reveal">Full Stack Web Developer</p>
+      <p class="hero-desc reveal">I build fast, accessible, and beautiful web applications — from pixel-perfect frontends to scalable backends.</p>
+      <div class="hero-btns reveal">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll ↓</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <p class="section-tag reveal">01 — About</p>
+      <h2 class="section-title reveal">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <strong>Aditya Sachin Gorave</strong>, a passionate Full Stack Web Developer currently interning at <strong>Future Interns</strong>. I love turning ideas into real, working products that solve actual problems.</p>
+          <p>Based in Pimpri, Maharashtra — I'm constantly learning, building, and improving. My goal is to craft web experiences that are as robust under the hood as they are beautiful on screen.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Projects Built</span></div>
+            <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Technologies</span></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Dedication</span></div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-inner">
+            <div class="avatar">AG</div>
+            <p class="card-name">Aditya Sachin Gorave</p>
+            <p class="card-role">Full Stack Developer</p>
+            <div class="card-tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <p class="section-tag reveal">02 — Skills</p>
+      <h2 class="section-title reveal">What I Work With</h2>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3>Frontend</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span>HTML5</span><div class="bar"><div class="fill" style="--w:95%"></div></div></div>
+            <div class="skill-item"><span>CSS3</span><div class="bar"><div class="fill" style="--w:90%"></div></div></div>
+            <div class="skill-item"><span>JavaScript</span><div class="bar"><div class="fill" style="--w:85%"></div></div></div>
+            <div class="skill-item"><span>React.js</span><div class="bar"><div class="fill" style="--w:80%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Backend</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span>Node.js</span><div class="bar"><div class="fill" style="--w:80%"></div></div></div>
+            <div class="skill-item"><span>Express.js</span><div class="bar"><div class="fill" style="--w:75%"></div></div></div>
+            <div class="skill-item"><span>REST APIs</span><div class="bar"><div class="fill" style="--w:78%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Database & Tools</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span>MongoDB</span><div class="bar"><div class="fill" style="--w:75%"></div></div></div>
+            <div class="skill-item"><span>MySQL</span><div class="bar"><div class="fill" style="--w:70%"></div></div></div>
+            <div class="skill-item"><span>Git & GitHub</span><div class="bar"><div class="fill" style="--w:85%"></div></div></div>
+            <div class="skill-item"><span>VS Code</span><div class="bar"><div class="fill" style="--w:95%"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <p class="section-tag reveal">03 — Projects</p>
+      <h2 class="section-title reveal">What I've Built</h2>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-num">01</div>
+          <h3>Personal Portfolio</h3>
+          <p>A responsive portfolio website showcasing skills, projects, and a working contact form. Built with HTML, CSS, and JavaScript.</p>
+          <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <a href="https://github.com/adityagorave21/FUTURE_FS_01" target="_blank" class="project-link">GitHub →</a>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-num">02</div>
+          <h3>Mini CRM System</h3>
+          <p>A client lead management system with CRUD operations, lead status tracking, notes, and secure admin access.</p>
+          <div class="project-tech"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+          <a href="https://github.com/adityagorave21/FUTURE_FS_02" target="_blank" class="project-link">GitHub →</a>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-num">03</div>
+          <h3>Local Business Website</h3>
+          <p>A professional website built for a real local business, designed to improve online presence and customer engagement.</p>
+          <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <a href="https://github.com/adityagorave21/FUTURE_FS_03" target="_blank" class="project-link">GitHub →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <p class="section-tag reveal">04 — Contact</p>
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>Have a project in mind or want to collaborate? Drop me a message and I'll get back to you as soon as possible.</p>
+          <div class="contact-details">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <span>adityagorave@email.com</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Location</span>
+              <span>Pimpri, Maharashtra, India</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/adityagorave21" target="_blank">github.com/adityagorave21</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" onsubmit="handleSubmit(event)">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn-primary">Send Message</button>
+          <p class="form-msg" id="formMsg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Aditya Sachin Gorave — Built for Future Interns Internship</p>
+      <p class="footer-links">
+        <a href="https://github.com/adityagorave21" target="_blank">GitHub</a> &nbsp;·&nbsp;
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
